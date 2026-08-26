@@ -1,0 +1,1943 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050505;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  background: #050505;
+}
+
+/* =================================
+   NAVBAR
+   ================================= */
+
+.navbar {
+  height: 90px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #777;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00a8ff;
+}
+
+/* =================================
+   HERO
+   ================================= */
+
+.hero {
+  min-height: 100vh;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: clamp(70px, 13vw, 180px);
+  line-height: 0.82;
+  letter-spacing: -8px;
+  font-weight: 700;
+  color: #00a8ff;
+}
+
+.tagline {
+  margin-top: 35px;
+  color: #888;
+  font-size: 15px;
+  letter-spacing: 4px;
+}
+
+/* =================================
+   ABOUT
+   ================================= */
+
+.about {
+  min-height: 100vh;
+  padding: 160px 60px;
+  border-top: 1px solid #1f1f1f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section-label {
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 60px;
+}
+
+.about h2 {
+  max-width: 1000px;
+  color: #00a8ff;
+  font-size: clamp(60px, 10vw, 140px);
+  line-height: 0.85;
+  letter-spacing: -7px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+.about-text {
+  max-width: 650px;
+  color: #888;
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+/* =================================
+   SKILLS
+   ================================= */
+
+.skills {
+  min-height: 100vh;
+  padding: 160px 60px;
+  border-top: 1px solid #1f1f1f;
+}
+
+.skills h2 {
+  color: #00a8ff;
+  font-size: clamp(60px, 10vw, 140px);
+  line-height: 0.85;
+  letter-spacing: -7px;
+  font-weight: 700;
+  margin: 60px 0 100px;
+}
+
+.skills-list {
+  border-top: 1px solid #222;
+}
+
+.skill {
+  display: grid;
+  grid-template-columns: 70px 1fr 350px;
+  align-items: center;
+  gap: 20px;
+  padding: 35px 0;
+  border-bottom: 1px solid #222;
+  transition: 0.3s ease;
+}
+
+.skill:hover {
+  padding-left: 20px;
+  padding-right: 20px;
+  background: #0d0d0d;
+}
+
+.skill > span {
+  color: #555;
+  font-size: 12px;
+}
+
+.skill h3 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.skill p {
+  color: #777;
+  font-size: 13px;
+}
+
+/* =================================
+   PROJECTS
+   ================================= */
+
+.projects {
+  min-height: 100vh;
+  padding: 160px 60px;
+  border-top: 1px solid #1f1f1f;
+}
+
+.projects h2 {
+  color: #00a8ff;
+  font-size: clamp(60px, 10vw, 140px);
+  line-height: 0.85;
+  letter-spacing: -7px;
+  font-weight: 700;
+  margin: 60px 0 100px;
+}
+
+.project-list {
+  border-top: 1px solid #222;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 70px 1fr 60px;
+  align-items: center;
+  gap: 20px;
+  padding: 45px 0;
+  border-bottom: 1px solid #222;
+  text-decoration: none;
+  color: white;
+  transition: 0.4s ease;
+}
+
+.project-card:hover {
+  padding-left: 25px;
+  padding-right: 25px;
+  background: #0d0d0d;
+}
+
+.project-number {
+  color: #555;
+  font-size: 12px;
+}
+
+.project-content h3 {
+  color: #fff;
+  font-size: clamp(25px, 4vw, 50px);
+  font-weight: 500;
+  letter-spacing: -1px;
+  transition: 0.3s;
+}
+
+.project-content p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.project-card:hover .project-content h3 {
+  transform: translateX(10px);
+}
+
+.project-arrow {
+  color: #555;
+  font-size: 30px;
+  transition: 0.3s;
+}
+
+.project-card:hover .project-arrow {
+  color: #00a8ff;
+  transform: translate(5px, -5px);
+}
+
+/* =================================
+   CONTACT
+   ================================= */
+
+.contact {
+  min-height: 90vh;
+  padding: 160px 60px;
+  border-top: 1px solid #1f1f1f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact h2 {
+  color: #00a8ff;
+  font-size: clamp(70px, 12vw, 170px);
+  line-height: 0.82;
+  letter-spacing: -8px;
+  font-weight: 700;
+  margin: 60px 0;
+}
+
+.contact-text {
+  max-width: 550px;
+  color: #888;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 45px;
+}
+
+.email-link {
+  width: fit-content;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 1px solid #555;
+  padding-bottom: 8px;
+  transition: 0.3s ease;
+}
+
+.email-link:hover {
+  color: #00a8ff;
+  border-color: #00a8ff;
+}
+
+/* =================================
+   CUSTOM CURSOR
+   ================================= */
+
+.custom-cursor {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #00a8ff;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.25s ease,
+    height 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.custom-cursor.cursor-hover {
+  width: 8px;
+  height: 8px;
+  background: #00a8ff;
+  border-color: #00a8ff;
+}
+
+/* =================================
+   FOOTER
+   ================================= */
+
+.footer {
+  padding: 30px 60px;
+  border-top: 1px solid #1f1f1f;
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* =================================
+   CAR BUCKS — CASE STUDY
+   ================================= */
+
+.project-showcase {
+  position: relative;
+  min-height: 100vh;
+  padding: 160px 60px;
+  border-top: 1px solid #1f1f1f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-showcase h2 {
+  color: #fa0000;
+  font-size: clamp(80px, 14vw, 200px);
+  line-height: 0.8;
+  letter-spacing: -10px;
+  font-weight: 700;
+  margin: 60px 0;
+}
+
+.project-showcase .project-visual {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  margin-bottom: 80px;
+  border: 1px solid rgba(255, 40, 40, 0.18);
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow:
+    0 0 35px rgba(255, 30, 30, 0.08),
+    inset 0 0 45px rgba(255, 30, 30, 0.035);
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease,
+    background 0.4s ease;
+}
+
+.project-showcase .project-visual::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 25, 25, 0.16);
+  filter: blur(100px);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.project-showcase .project-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(255, 35, 35, 0.09),
+      transparent 55%
+    );
+  z-index: -1;
+  pointer-events: none;
+}
+
+.project-showcase .project-visual:hover {
+  border-color: rgba(255, 45, 45, 0.38);
+  background: #101010;
+  box-shadow:
+    0 0 55px rgba(255, 30, 30, 0.14),
+    inset 0 0 60px rgba(255, 30, 30, 0.055);
+}
+
+.carbucks-logo {
+  width: 520px;
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  object-fit: contain;
+  mix-blend-mode: screen;
+}
+
+.project-showcase .carbucks-logo {
+  position: relative;
+  z-index: 2;
+  transition:
+    transform 0.45s ease,
+    filter 0.45s ease;
+}
+
+.project-showcase .project-visual:hover .carbucks-logo {
+  transform: scale(1.025);
+  filter: drop-shadow(0 0 18px rgba(255, 35, 35, 0.22));
+}
+
+.project-showcase .visual-subtext {
+  position: relative;
+  z-index: 2;
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  opacity: 0.65;
+  text-align: center;
+}
+
+.showcase-description {
+  max-width: 720px;
+  margin: 45px auto 90px;
+  text-align: center;
+  color: #888;
+  font-size: 18px;
+  line-height: 1.8;
+  opacity: 0.78;
+}
+
+/* =================================
+   THE PROJECT
+   ================================= */
+
+.showcase-intro {
+  max-width: 900px;
+  margin: 0 auto 100px;
+}
+
+.showcase-intro > span,
+.business-context > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  opacity: 0.55;
+}
+
+.showcase-intro h3 {
+  margin: 0 0 25px;
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: 0.95;
+  letter-spacing: -2px;
+}
+
+.showcase-intro p {
+  max-width: 720px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.8;
+  opacity: 0.72;
+}
+
+/* =================================
+   MY ROLE
+   ================================= */
+
+.role-heading {
+  margin: 0 0 45px;
+}
+
+.role-heading span,
+.project-statement > span {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: rgba(77, 163, 255, 0.85);
+}
+
+.role-heading h3 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 0.95;
+  letter-spacing: -3px;
+}
+
+.showcase-info {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  margin-bottom: 110px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.showcase-info > div {
+  position: relative;
+  min-height: 210px;
+  padding: 34px;
+  overflow: hidden;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.012);
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.showcase-info > div::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2px;
+  height: 0;
+  background: #4da3ff;
+  box-shadow: 0 0 18px rgba(77, 163, 255, 0.7);
+  transition: height 0.35s ease;
+}
+
+.showcase-info > div:hover {
+  transform: translateY(-5px);
+  background: rgba(77, 163, 255, 0.035);
+  border-color: rgba(77, 163, 255, 0.22);
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.18),
+    inset 8px 0 30px rgba(77, 163, 255, 0.025);
+}
+
+.showcase-info > div:hover::before {
+  height: 100%;
+}
+
+.showcase-info span {
+  display: block;
+  margin-bottom: 35px;
+  color: #4da3ff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.showcase-info > div:hover span {
+  opacity: 1;
+}
+
+.showcase-info strong {
+  display: block;
+  max-width: 500px;
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 500;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.showcase-info > div:hover strong {
+  transform: translateX(4px);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* =================================
+   BUSINESS CONTEXT
+   ================================= */
+
+.business-context {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto 120px;
+  padding: 70px 0 0;
+}
+
+.business-context::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55px;
+  height: 1px;
+  background: rgba(77, 163, 255, 0.8);
+  box-shadow: 0 0 14px rgba(77, 163, 255, 0.35);
+}
+
+.business-context > span {
+  color: rgba(77, 163, 255, 0.85);
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  opacity: 1;
+}
+
+.business-context > p {
+  max-width: 900px;
+  margin: 35px 0 65px;
+  font-size: clamp(28px, 4vw, 52px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  font-weight: 500;
+}
+
+.business-location {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.business-location::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 90px;
+  height: 1px;
+  background: rgba(255, 45, 45, 0.75);
+  box-shadow: 0 0 12px rgba(255, 45, 45, 0.25);
+}
+
+.business-location span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: rgba(77, 163, 255, 0.85);
+  opacity: 1;
+}
+
+.business-location strong {
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* =================================
+   PERSONAL STATEMENT
+   ================================= */
+
+.project-statement {
+  --statement-accent: #4da3ff;
+  position: relative;
+  padding: 130px 0 120px;
+  margin-bottom: 100px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.project-statement::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  left: -180px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(77, 163, 255, 0.055);
+  filter: blur(110px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.project-statement::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 90px;
+  left: 0;
+  top: 0;
+  background: #4da3ff;
+  box-shadow: 0 0 20px rgba(77, 163, 255, 0.55);
+}
+
+.project-statement h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 0 42px;
+  font-size: clamp(42px, 7.5vw, 108px);
+  line-height: 0.9;
+  letter-spacing: -5px;
+  font-weight: 600;
+}
+
+.project-statement p {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0;
+  font-size: clamp(21px, 3vw, 38px);
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.project-statement p::first-line {
+  color: rgba(77, 163, 255, 0.95);
+}
+
+/* =================================
+   WORKING PHILOSOPHY
+   ================================= */
+
+.working-philosophy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 45px;
+  margin-top: 65px;
+}
+
+.working-philosophy span {
+  position: relative;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: #4da3ff;
+  text-shadow: 0 0 18px rgba(77, 163, 255, 0.2);
+}
+
+.working-philosophy span:not(:last-child)::after {
+  content: "•";
+  position: absolute;
+  right: -27px;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* =================================
+   CTA
+   ================================= */
+
+.project-cta {
+  position: relative;
+  padding: 110px 0 40px;
+  overflow: hidden;
+}
+
+.project-cta::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  right: -220px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(77, 163, 255, 0.06);
+  filter: blur(120px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.project-cta::after {
+  content: "";
+  position: absolute;
+  top: 110px;
+  left: 0;
+  width: 55px;
+  height: 1px;
+  background: #4da3ff;
+  box-shadow: 0 0 16px rgba(77, 163, 255, 0.55);
+}
+
+.project-cta p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 35px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: rgba(77, 163, 255, 0.85);
+  opacity: 1;
+}
+
+.project-cta h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 0 30px;
+  font-size: clamp(42px, 7vw, 100px);
+  line-height: 0.9;
+  letter-spacing: -5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.project-cta .cta-description {
+  position: relative;
+  z-index: 1;
+  display: block;
+  max-width: 650px;
+  margin-bottom: 45px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.project-cta a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  max-width: 1000px;
+  font-size: clamp(42px, 7vw, 100px);
+  line-height: 0.92;
+  letter-spacing: -4px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.95);
+  text-decoration: none;
+  transition:
+    color 0.35s ease,
+    gap 0.35s ease,
+    text-shadow 0.35s ease;
+}
+
+.project-cta a:hover {
+  gap: 35px;
+  color: #4da3ff;
+  text-shadow: 0 0 25px rgba(77, 163, 255, 0.25);
+}
+
+.project-cta a span {
+  font-size: 0.65em;
+  color: #4da3ff;
+  transition:
+    transform 0.35s ease,
+    filter 0.35s ease;
+}
+
+.project-cta a:hover span {
+  transform: translateX(6px);
+  filter: drop-shadow(0 0 8px rgba(77, 163, 255, 0.6));
+}
+
+/* =================================
+   BUSINESS NETWORK
+   ================================= */
+
+.business-network {
+  position: relative;
+  padding: 120px 0 110px;
+  margin: 80px 0 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.business-network::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(77, 163, 255, 0.035);
+  filter: blur(120px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.network-label {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-bottom: 22px;
+  color: #4da3ff;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.business-network > p {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  margin: 0 auto 55px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =================================
+   BUSINESS LOGOS
+   ================================= */
+
+.business-logos {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.business-logo {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.025);
+  overflow: visible;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.business-logo:hover {
+  transform: translateY(-7px) scale(1.08);
+  border-color: rgba(77, 163, 255, 0.55);
+  background: rgba(77, 163, 255, 0.045);
+  box-shadow: 0 0 28px rgba(77, 163, 255, 0.16);
+}
+
+.business-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* =================================
+   TEMPORARY MONOGRAMS
+   ================================= */
+
+.logo-placeholder {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* =================================
+   OM SUITS
+   ================================= */
+
+.om-suits-mark {
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(77, 163, 255, 0.08),
+      rgba(255, 255, 255, 0.02)
+    );
+}
+
+.os-mark {
+  position: relative;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Georgia, serif;
+  font-style: italic;
+  letter-spacing: -5px;
+  color: rgba(255, 255, 255, 0.9);
+  transform: translateX(-2px);
+}
+
+.os-mark::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  bottom: -5px;
+  width: 25px;
+  height: 1px;
+  background: #4da3ff;
+  box-shadow: 0 0 8px rgba(77, 163, 255, 0.5);
+}
+
+/* =================================
+   HOVER NAME
+   ================================= */
+
+.business-logo::after {
+  content: attr(title);
+  position: absolute;
+  left: 50%;
+  bottom: -34px;
+  transform: translateX(-50%) translateY(5px);
+  white-space: nowrap;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.72);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.business-logo:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* =================================
+   MORE BUSINESSES
+   ================================= */
+
+.more-businesses {
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+
+.more-businesses span {
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.65);
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.more-businesses:hover {
+  transform: translateY(-7px) scale(1.08);
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.035);
+  box-shadow: none;
+}
+
+.more-businesses:hover span {
+  transform: rotate(90deg);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* =================================
+   FINAL LINE
+   ================================= */
+
+.business-network-bottom {
+  position: relative;
+  z-index: 1;
+  margin-top: 95px;
+}
+
+.business-network-bottom h3 {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 62px);
+  line-height: 0.95;
+  letter-spacing: -2.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* =================================
+   MOBILE
+   ================================= */
+
+@media (max-width: 700px) {
+  .navbar {
+    height: 75px;
+    padding: 0 30px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 8px;
+  }
+
+  .hero {
+    padding: 30px;
+  }
+
+  h1 {
+    letter-spacing: -5px;
+  }
+
+  .tagline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .about {
+    padding: 100px 30px;
+  }
+
+  .about h2 {
+    letter-spacing: -4px;
+  }
+
+  .about-text {
+    font-size: 16px;
+  }
+
+  .skills {
+    padding: 100px 30px;
+  }
+
+  .skills h2 {
+    letter-spacing: -4px;
+    margin-bottom: 70px;
+  }
+
+  .skill {
+    grid-template-columns: 40px 1fr;
+    gap: 15px;
+  }
+
+  .skill p {
+    grid-column: 2;
+  }
+
+  .skill h3 {
+    font-size: 16px;
+  }
+
+  .projects {
+    padding: 100px 30px;
+  }
+
+  .projects h2 {
+    letter-spacing: -4px;
+    margin-bottom: 70px;
+  }
+
+  .project-card {
+    grid-template-columns: 40px 1fr 40px;
+    padding: 30px 0;
+  }
+
+  .project-content h3 {
+    font-size: 24px;
+  }
+
+  .contact {
+    padding: 100px 30px;
+  }
+
+  .contact h2 {
+    letter-spacing: -5px;
+  }
+
+  .contact-text {
+    font-size: 16px;
+  }
+
+  .email-link {
+    font-size: 15px;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+
+  .footer {
+    padding: 25px 30px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .project-showcase {
+    padding: 100px 30px;
+  }
+
+  .project-showcase h2 {
+    letter-spacing: -5px;
+  }
+
+  .project-showcase .project-visual {
+    height: 300px;
+  }
+
+  .carbucks-logo {
+    width: 90%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto 12px;
+  }
+
+  .project-showcase .showcase-description {
+    margin: 35px auto 65px;
+    font-size: 16px;
+  }
+
+  .showcase-intro {
+    margin-bottom: 70px;
+  }
+
+  .showcase-intro h3 {
+    letter-spacing: -1px;
+  }
+
+  .showcase-intro p {
+    font-size: 16px;
+  }
+
+  .role-heading {
+    margin-bottom: 32px;
+  }
+
+  .role-heading h3 {
+    font-size: 44px;
+    letter-spacing: -2px;
+  }
+
+  .showcase-info {
+    grid-template-columns: 1fr;
+    margin-bottom: 80px;
+  }
+
+  .showcase-info > div {
+    min-height: auto;
+    padding: 28px 24px;
+  }
+
+  .showcase-info span {
+    margin-bottom: 20px;
+  }
+
+  .showcase-info strong {
+    font-size: 16px;
+  }
+
+  .business-context {
+    padding-top: 55px;
+    margin-bottom: 80px;
+  }
+
+  .business-context > p {
+    margin: 28px 0 45px;
+    font-size: 27px;
+    letter-spacing: -0.8px;
+  }
+
+  .business-location {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .project-statement {
+    padding: 85px 0 75px;
+    margin-bottom: 70px;
+  }
+
+  .project-statement::after {
+    height: 60px;
+  }
+
+  .project-statement h3 {
+    font-size: 48px;
+    letter-spacing: -2.5px;
+    line-height: 0.92;
+    margin-bottom: 30px;
+  }
+
+  .project-statement p {
+    font-size: 21px;
+    line-height: 1.35;
+  }
+
+  .working-philosophy {
+    gap: 22px;
+    margin-top: 45px;
+  }
+
+  .working-philosophy span {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .working-philosophy span:not(:last-child)::after {
+    right: -14px;
+  }
+
+  .project-cta {
+    padding: 80px 0 25px;
+  }
+
+  .project-cta::after {
+    top: 80px;
+  }
+
+  .project-cta p {
+    margin-bottom: 25px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .project-cta h3 {
+    font-size: 47px;
+    line-height: 0.92;
+    letter-spacing: -2.5px;
+  }
+
+  .project-cta .cta-description {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+  }
+
+  .project-cta a {
+    font-size: 46px;
+    letter-spacing: -2px;
+    line-height: 0.95;
+    gap: 15px;
+  }
+
+  .project-cta a:hover {
+    gap: 20px;
+  }
+
+  .business-network {
+    padding: 85px 0 75px;
+    margin-top: 50px;
+  }
+
+  .business-network > p {
+    font-size: 14px;
+    margin-bottom: 45px;
+  }
+
+  .business-logos {
+    gap: 14px;
+  }
+
+  .business-logo {
+    width: 62px;
+    height: 62px;
+  }
+
+  .business-logo::after {
+    display: none;
+  }
+
+  .business-network-bottom {
+    margin-top: 70px;
+  }
+
+  .business-network-bottom h3 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+  }
+}
+/* =================================
+   CINEMATIC MORPHING INTRO
+   ================================= */
+
+.intro-animation {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  background: #050505;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
+
+  animation: introBackground 4.2s ease forwards;
+}
+
+
+/* =================================
+   SMALL INTRO LABEL
+   ================================= */
+
+.intro-small {
+  margin-bottom: 22px;
+
+  color: #4da3ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 6px;
+
+  opacity: 0;
+
+  animation:
+    introLabelIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards,
+    introLabelOut 0.7s ease 2.25s forwards;
+}
+
+
+/* =================================
+   INTRO NAME
+   ================================= */
+
+.intro-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #fff;
+
+  font-size: clamp(70px, 12vw, 170px);
+  line-height: 0.78;
+
+  letter-spacing: -8px;
+  font-weight: 700;
+
+  transform-origin: center;
+}
+
+
+/* =================================
+   MADHAV
+   ================================= */
+
+.intro-madhav {
+  display: block;
+
+  opacity: 0;
+
+  transform:
+    translateY(80px)
+    scale(1.08);
+
+  animation:
+    introMadhavIn 1s cubic-bezier(0.16, 1, 0.3, 1) 0.35s forwards,
+    introMadhavMorph 1.15s cubic-bezier(0.65, 0, 0.35, 1) 2.25s forwards;
+}
+
+
+/* =================================
+   SHARMA
+   ================================= */
+
+.intro-sharma {
+  display: block;
+
+  color: #fff;
+
+  opacity: 0;
+
+  transform:
+    translateY(80px)
+    scale(1.08);
+
+  animation:
+    introSharmaIn 1s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards,
+    introSharmaMorph 1.15s cubic-bezier(0.65, 0, 0.35, 1) 2.35s forwards;
+}
+
+
+/* =================================
+   INTRO LINE
+   ================================= */
+
+.intro-line {
+  width: 0;
+  height: 1px;
+
+  margin-top: 30px;
+
+  background: #00a8ff;
+
+  box-shadow:
+    0 0 10px rgba(0, 168, 255, 0.45),
+    0 0 25px rgba(0, 168, 255, 0.2);
+
+  animation:
+    introLineIn 0.8s ease 1.25s forwards,
+    introLineOut 0.6s ease 2.3s forwards;
+}
+
+
+/* =================================
+   HERO — SEAMLESS HANDOFF
+   ================================= */
+
+.hero .eyebrow,
+.hero h1,
+.hero .tagline {
+  opacity: 0;
+}
+
+
+/* HELLO, I'M */
+
+.hero .eyebrow {
+  animation:
+    heroEyebrowIn 0.75s ease 3.45s forwards;
+}
+
+
+/* ACTUAL HERO NAME */
+
+.hero h1 {
+  animation:
+    heroNameIn 0.65s ease 3.35s forwards;
+}
+
+
+/* TAGLINE */
+
+.hero .tagline {
+  animation:
+    heroTaglineIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 3.65s forwards;
+}
+
+
+/* =================================
+   INTRO ENTRANCE
+   ================================= */
+
+@keyframes introLabelIn {
+
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes introMadhavIn {
+
+  0% {
+    opacity: 0;
+    transform:
+      translateY(80px)
+      scale(1.08);
+  }
+
+  100% {
+    opacity: 1;
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+@keyframes introSharmaIn {
+
+  0% {
+    opacity: 0;
+    transform:
+      translateY(80px)
+      scale(1.08);
+  }
+
+  100% {
+    opacity: 1;
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+/* =================================
+   CLEAN NAME TRANSITION
+   ================================= */
+
+@keyframes introMadhavMorph {
+
+  0% {
+    transform:
+      translateY(0)
+      scale(1);
+
+    color: #ffffff;
+  }
+
+  35% {
+    transform:
+      translateY(-3px)
+      scale(0.97);
+
+    color: #e8f5ff;
+  }
+
+  70% {
+    transform:
+      translateY(2px)
+      scale(0.91);
+
+    color: #4da3ff;
+  }
+
+  100% {
+    transform:
+      translateY(8px)
+      scale(0.86);
+
+    color: #00a8ff;
+  }
+
+}
+
+
+@keyframes introSharmaMorph {
+
+  0% {
+    transform:
+      translateY(0)
+      scale(1);
+
+    color: #ffffff;
+  }
+
+  35% {
+    transform:
+      translateY(-3px)
+      scale(0.97);
+
+    color: #e8f5ff;
+  }
+
+  70% {
+    transform:
+      translateY(2px)
+      scale(0.91);
+
+    color: #4da3ff;
+  }
+
+  100% {
+    transform:
+      translateY(8px)
+      scale(0.86);
+
+    color: #00a8ff;
+  }
+
+}
+
+
+/* =================================
+   INTRO DETAILS
+   ================================= */
+
+@keyframes introLabelOut {
+
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+}
+
+
+@keyframes introLineIn {
+
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+
+  100% {
+    width: 90px;
+    opacity: 1;
+  }
+
+}
+
+
+@keyframes introLineOut {
+
+  0% {
+    width: 90px;
+    opacity: 1;
+  }
+
+  100% {
+    width: 0;
+    opacity: 0;
+  }
+
+}
+
+
+/* =================================
+   HERO REVEAL
+   ================================= */
+
+@keyframes heroEyebrowIn {
+
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes heroNameIn {
+
+  0% {
+    opacity: 0;
+    transform:
+      translateY(8px)
+      scale(0.985);
+  }
+
+  100% {
+    opacity: 1;
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+@keyframes heroTaglineIn {
+
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =================================
+   INTRO BACKGROUND
+   ================================= */
+
+@keyframes introBackground {
+
+  0% {
+    opacity: 1;
+  }
+
+  72% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+}
+
+
+/* =================================
+   MOBILE
+   ================================= */
+
+@media (max-width: 700px) {
+
+  .intro-name {
+    font-size: clamp(58px, 17vw, 105px);
+    letter-spacing: -5px;
+  }
+
+  .intro-small {
+    font-size: 8px;
+    letter-spacing: 4px;
+    margin-bottom: 17px;
+  }
+
+  .intro-line {
+    margin-top: 24px;
+  }
+
+}
+/* =================================
+   INACTIVE PROJECTS
+   ================================= */
+
+.project-card-disabled {
+  cursor: default;
+}
+
+.project-card-disabled:hover {
+  padding-left: 25px;
+  padding-right: 25px;
+  background: #0d0d0d;
+}
+
+.project-card-disabled:hover .project-content h3 {
+  transform: translateX(10px);
+}
+
+.project-card-disabled:hover .project-arrow {
+  color: #555;
+  transform: none;
+}
+/* =================================
+   RESPONSIVE SAFETY POLISH
+   ================================= */
+
+@media (max-width: 900px) {
+  .navbar,
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .contact,
+  .project-showcase {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .skill {
+    grid-template-columns: 50px 1fr 220px;
+  }
+
+  .showcase-info {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-showcase .project-visual {
+    height: 320px;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .hero,
+  .about,
+  .skills,
+  .projects,
+  .contact,
+  .project-showcase {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section-label {
+    letter-spacing: 2.5px;
+  }
+
+  .project-card {
+    min-width: 0;
+  }
+
+  .project-content {
+    min-width: 0;
+  }
+
+  .project-content h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .showcase-info {
+    grid-template-columns: 1fr;
+  }
+
+  .business-network {
+    width: 100%;
+  }
+
+  .business-logos {
+    width: 100%;
+  }
+
+  .project-cta a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .intro-animation {
+    overflow: hidden;
+  }
+
+  .intro-name {
+    max-width: 100%;
+    text-align: center;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
